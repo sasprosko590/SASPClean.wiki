@@ -1,43 +1,33 @@
-# SASCleaner
 
+# System Cleanup and Optimization Script Wiki
 
+## Project Information
 
-**Version**: 0.0.1
+- Version:** 0.0.1
+- Copyright:** © 2023 Sasprosko/Umut
+- License:** MIT
+- **License File:** [LICENSE](https://github.com/sasprosko590/SASCleaner/blob/main/LICENSE)
 
+## Project Description
 
-
-**Copyright**: © 2023 Sasprosko/Umut
-
-
-
-**License**: MIT
-
-
-
-## Description
-
-
-
-This project was coded with the goal of restoring the performance of the computer quickly, purely and regularly to what it was when it was first purchased. The code contains no malicious intent and is free of malware.
-
-
+This project aims to bring back the performance of the computer as it was the day it was first purchased in a fast, pure and tidy way. The code is free of malicious intent and contains no malware. The usage and contribution processes for this project are described in detail below.
 
 ## Usage
 
+#### 1. Installation
 
+To install project dependencies, run the following command in the terminal:
 
-The project includes a set of functions that perform various cleaning and maintenance operations. These functions focus in particular on the ability to clean up specific folders and run some system tools.
+```bash
+npm install
+```
 
+### 2. Cleaning Operations
 
+The project has the ability to clean certain folders on your computer and run system tools. Consider the following example usage to start these processes:
 
-**Example Usage:**
-
-
-
-```javascript
+```js
 const { clear } = require('./index');
-
-
 
 // Start certain operations
 clear({
@@ -48,52 +38,45 @@ clear({
 });
 ```
 
+### 3. Functions
 
+The project contains the following basic functions:
 
-The example above shows an example use case that initiates certain cleaning and maintenance operations. You can call the function by selecting the desired operations and specifying options.
+- `clear(options)`: A function to clean specified folders, open tools and perform additional cleaning operations.
 
+### 4. Example Of Use
+```js
+const cleaner = require("./index");
 
+async function runExample() {
+  try {
+    console.log("Running system cleanup and optimization script...");
 
-## Functions
+    const options = {
+      openDiskCleaner: true,
+      openMRT: true,
+      openSFC: true,
+      openDismRepair: true,
+      openDismGetPackages: true,
+      openDismAddPackages: true,
+    };
+    await cleaner.clear(options);
 
+    console.log("System cleanup and optimization completed successfully!");
+  } catch (error) {
+    console.error("Error during system cleanup and optimization:", error.message);
+  }
+}
 
-
-### `clear(options)`
-
-
-
-Cleans specific folders, runs selected tools and performs additional cleaning operations.
-
-
-
-**Parameters:**
-
-
-
-- `options` (Object): Options object for controlling cleanup and open tool operations.
-  - `openDiskCleaner` (Boolean): Option to open the Disk Cleaner tool.
-  - `openMRT` (Boolean): Option to open the Malware Removal Tool.
-  - `openSFC` (Boolean): Option to run the System File Checker.
-  - `openDismRepair` (Boolean): Option to run the DISM Repair tool.
-  - `openDismGetPackages` (Boolean): Option to list the packages installed with DISM.
-  - `openDismAddPackages` (Boolean): Option to add packages with DISM.
-
-
-
-**Example Usage:**
-
-
-
-```javascript
-const { clear } = require('./index');
-
-
-
-// Start certain operations
-clear({
-  openDiskCleaner: true,
-  openMRT: true,
-  openSFC: true,
-  // Other options...
-});
+runExample();
 ```
+
+## FAQ (Frequently Asked Questions)
+
+**Q: How does the project work?**
+
+A: The project contains a set of functions that provide the ability to clean up specific folders and run system tools. See [Usage](https://github.com/sasprosko590/SASCleaner/blob/main/README.md)' for more information.
+
+**Q: What is the license of the project?**
+
+A: The project is licensed under the MIT license. See [LICENSE](https://github.com/sasprosko590/SASCleaner/blob/main/LICENSE) for more information.
