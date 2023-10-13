@@ -10,7 +10,7 @@
 
 ## Project Description
 
-This project aims to bring back the performance of the computer as it was the day it was first purchased in a fast, pure and tidy way. The code is free of malicious intent and contains no malware. The usage and contribution processes for this project are described in detail below.
+This project aims to restore the computer's performance in a fast, pure and tidy way, as it was when it was first purchased. The code installs Windows errors, missing trinkets like blue screen errors, images, etc. The code is non-malicious and contains no malware.
 
 ## Usage
 
