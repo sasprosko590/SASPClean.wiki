@@ -1,82 +1,38 @@
+# System Cleanup and Optimization Script 🚀
 
-# System Cleanup and Optimization Script Wiki
+## Overview 🌐
 
-## Project Information
+This script was created to restore the computer to the fast, pure and tidy performance it had when it was first purchased.
 
-- Version:** 0.0.1
-- Copyright:** © 2023 Sasprosko/Umut
-- License:** MIT
-- **License File:** [LICENSE](https://github.com/sasprosko590/SASCleaner/blob/main/LICENSE)
+- **Version:** 0.0.3
+- **License:** MIT
+- **Copyright:** (c) 2023 Sasprosko/Umut
 
-## Project Description
+### System Cleaning 🚮
 
-This project aims to restore the computer's performance in a fast, pure and tidy way, as it was when it was first purchased. The code installs Windows errors, missing trinkets like blue screen errors, images, etc. The code is non-malicious and contains no malware.
+The `clear` function manages the general cleaning process. It takes default folders, opens selected tools and deletes files in specified folders.
 
-## Usage
+#### Notes
 
-#### 1. Installation
+- I recommend to always set "Dism" to "true",
+- I don't have any bad intentions, there is no bad software in the code, and there is no such thing as taking the user's name in the code.
+- Update your drivers.
+- Close unnecessary startup programs in the task manager.
+- Empty the trash can.
+- Check for windows updates.
+- Clear your browsers' caches.
+- Restart the computer each time the code terminates.
+- Remember to set the power options to "High Performance" or "Ultimate Performance".,
+- If you press the Windows key from the keyboard and type "Adjust the appearance and performance of Windows" in the search field and click on it, if you click on "Adjust for best performance" in the window that appears in front of you "Performance Options" and press "Apply" and exit, your computer will get better performance, and my settings are as follows;
 
-To install project dependencies, run the following command in the terminal:
+- ✅ Custom:
 
-```bash
-npm install
-```
+- ✅ Show thumbnails instead of icons
+- ✅ Smooth edges of screen fonts
+- ✅ Use drop shadows for icon labels on the desktop
 
-### 2. Cleaning Operations
+## Usage 🚀
 
-The project has the ability to clean certain folders on your computer and run system tools. Consider the following example usage to start these processes:
-
-```js
-const { clear } = require('./index');
-
-// Start certain operations
-clear({
-  openDiskCleaner: true,
-  openMRT: true,
-  openSFC: true,
-  // Other options...
-});
-```
-
-### 3. Functions
-
-The project contains the following basic functions:
-
-- `clear(options)`: A function to clean specified folders, open tools and perform additional cleaning operations.
-
-### 4. Example Of Use
-```js
-const cleaner = require("./index");
-
-async function runExample() {
-  try {
-    console.log("Running system cleanup and optimization script...");
-
-    const options = {
-      openDiskCleaner: true,
-      openMRT: true,
-      openSFC: true,
-      openDismRepair: true,
-      openDismGetPackages: true,
-      openDismAddPackages: true,
-    };
-    await cleaner.clear(options);
-
-    console.log("System cleanup and optimization completed successfully!");
-  } catch (error) {
-    console.error("Error during system cleanup and optimization:", error.message);
-  }
-}
-
-runExample();
-```
-
-## FAQ (Frequently Asked Questions)
-
-**Q: How does the project work?**
-
-A: The project contains a set of functions that provide the ability to clean up specific folders and run system tools. See [Usage](https://github.com/sasprosko590/SASCleaner/blob/main/README.md)' for more information.
-
-**Q: What is the license of the project?**
-
-A: The project is licensed under the MIT license. See [LICENSE](https://github.com/sasprosko590/SASCleaner/blob/main/LICENSE) for more information.
+- If you don't know anything you can look in the `index.test.js` file.
+- If you don't know anything, you can do it by running `index.py` and confirming all the cmds that appear in front of you. (note: I got support from chatgpt because I am new to py. thanks chatgpt.)
+- You can also run it easily with `start_cleanup.bat` but restart the PC after you have done all that.
